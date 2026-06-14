@@ -373,7 +373,7 @@ function popup.create(what, vim_options)
   -- title
   if vim_options.title then
     -- TODO: Check out how title works with weird border combos.
-    border_options.title = vim_options.title
+    -- border_options.title = vim_options.title
   end
 
   local border = nil
